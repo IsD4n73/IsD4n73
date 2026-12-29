@@ -4,7 +4,7 @@
 
 # Ciao, sono Dante 👋
 
-**🖥️ Web Dev | 💻 Software Dev**
+**🖥️ Web Dev | 💻 Software Dev | 📱 Mobile Dev**
 
 [Repository](https://github.com/IsD4n73?tab=repositories) • [Progetti con stella](https://github.com/IsD4n73?tab=stars) • [Seguimi](https://github.com/IsD4n73)
 
