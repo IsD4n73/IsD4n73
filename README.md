@@ -65,9 +65,7 @@
 
 ## Stats
 
-<!-- Servizio in pausa (503 DEPLOYMENT_PAUSED), da riattivare quando torna online:
-<img src="https://github-readme-stats.vercel.app/api?username=isd4n73&show_icons=true&theme=dracula&locale=it" alt="Statistiche GitHub di IsD4n73">
--->
+<img src="https://raw.githubusercontent.com/IsD4n73/IsD4n73/output/github-stats.svg" alt="Statistiche GitHub di IsD4n73">
 
 <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=IsD4n73&theme=transparent&locale=it&date_format=j%20M%5B%20Y%5D&fire=EB5454" alt="GitHub Streak"></a>
 

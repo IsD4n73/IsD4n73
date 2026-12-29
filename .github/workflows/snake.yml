@@ -13,6 +13,16 @@ jobs:
     timeout-minutes: 10
     
     steps:
+      # prima dello snake: quella action gira in Docker come root e creerebbe dist/ non scrivibile
+      - name: generate github-stats.svg
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&theme=dracula&locale=it&include_all_commits=true&hide=contribs
+          path: dist/github-stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: "true"
+
       - name: generate github-contribution-grid-snake.svg
         uses: Platane/snk@v3
         with:
@@ -23,7 +33,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     
-      - name: push github-contribution-grid-snake.svg to the output branch
+      - name: push the generated svg files to the output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
